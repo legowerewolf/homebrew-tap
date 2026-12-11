@@ -5,9 +5,9 @@ class Ao3fetch < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/legowerewolf/homebrew-tap/releases/download/ao3fetch-2.1.10"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "71ca1a6b0c780ee99f05608d4e33928b30494ce724e63199393045bdae13273e"
-    sha256 cellar: :any,                 x86_64_linux: "cfb444ec5e7ab322e06a2dedda327ae02c90004ee03de60827143389a8a4312e"
+    root_url "https://github.com/legowerewolf/homebrew-tap/releases/download/ao3fetch-2.1.11"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "baf598c220dedfe728ed1b742b2006a557eeb18aa393a60c2e085829816e5200"
+    sha256 cellar: :any,                 x86_64_linux: "2980fee803ca7b2c4ee1df9dfb690a215bd0ad3e0e4a76beaa431ff23e1f0852"
   end
 
   depends_on "go" => :build
