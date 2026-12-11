@@ -1,7 +1,7 @@
 class Ao3fetch < Formula
   desc "Tool for collecting work URLs from AO3 list views"
   homepage "https://github.com/legowerewolf/AO3fetch"
-  url "https://github.com/legowerewolf/AO3fetch.git", tag: "v2.1.10", revision: "41b3b3090b52b03b5475f555ef73f54b09389467"
+  url "https://github.com/legowerewolf/AO3fetch.git", tag: "v2.1.11", revision: "7e5607bcbaf5173b1c9737d962943289cd664c86"
   license "MIT"
 
   bottle do
